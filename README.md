@@ -47,7 +47,7 @@ The script:
 ## Run the Script
 
 ```bash
-python anthropic_stream.py
+python claude_essentials.py
 ```
 
 Example:
